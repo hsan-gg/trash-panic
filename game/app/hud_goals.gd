@@ -1,6 +1,6 @@
 class_name HudGoals
 extends Control
-## The shift's goals on the HUD (GAME_PLAN.md §4, §6): three QUEST cards under the stars (icon, text, progress bar,
+## The shift's goals on the HUD: three QUEST cards under the stars (icon, text, progress bar,
 ## a stamp when done), the flaming COMBO pill under the orders, and the LEVEL badge under the timer.
 
 const ROW := Vector2(296, 48)

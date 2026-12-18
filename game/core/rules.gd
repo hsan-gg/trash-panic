@@ -1,6 +1,6 @@
 class_name Rules
 extends RefCounted
-## SORT STORM's rules as data and pure functions (PLAN.md), shared by the host simulation and the tests.
+## SORT STORM's rules as data and pure functions, shared by the host simulation and the tests.
 ## A giant Dropper machine rains waste into the room. Two workers carry it to the Recycling Machine's inputs to fill
 ## its orders, and deal with bombs, nuclear waste, leaking batteries and intruders before the pollution explodes.
 
@@ -28,7 +28,7 @@ const ITEMS := {
 const BINS := ["chute", "container", "batterybin"]  ## emergency chute, shielded container, battery bin
 const HAZARDS := ["bomb", "nuke", "battery"]
 
-## THE MAPS (GAME_PLAN.md §2): one game, three maps. Each has its own room, look, machine inputs, waste, Dropper bag
+## THE MAPS: one game, three maps. Each has its own room, look, machine inputs, waste, Dropper bag
 ## (animals and hazards), chaos and music, plus its own trouble run by Shift._tick_map(): ROT & ROLL rots food and
 ## tilts the floor, CIRCUIT BREAKERS trips the machine inputs. look: floor/water shader colours and the light: one
 ## dominant colour per map, a warm or cool key light against a complementary fill (sunny noon, golden hour, neon night).
@@ -83,7 +83,7 @@ const THROW_TILES := 4
 const BELT_STEP_S := 0.55  ## seconds for a belt to carry an item one tile
 const BELT_STEP_RUSH_S := 0.35
 
-## COMBO (GAME_PLAN.md §4): right deliveries less than COMBO_WINDOW_S apart chain; the chain multiplies their points.
+## COMBO: right deliveries less than COMBO_WINDOW_S apart chain; the chain multiplies their points.
 const COMBO_WINDOW_S := 6.0
 const COMBO_STEPS := [[10, 3.0], [6, 2.0], [3, 1.5]]  ## [chain length, multiplier], longest first
 const QUEST_COINS := 40
@@ -108,7 +108,7 @@ const FINAL_S := 10.0  ## the closing countdown moment
 const FINAL_CONTRACT_S := 28.0
 const FINAL_MULTIPLIER := 2
 
-## DIFFICULTY (GAME_PLAN.md §3): the shift climbs a level every LEVEL_S, from calm to frantic. Index = level - 1.
+## DIFFICULTY: the shift climbs a level every LEVEL_S, from calm to frantic. Index = level - 1.
 const LEVEL_S := 36.0
 const MAX_LEVEL := 5
 const WASTE_GAPS := [4.4, 3.8, 3.2, 2.7, 2.2]  ## seconds between two pieces of waste

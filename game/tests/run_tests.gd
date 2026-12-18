@@ -776,7 +776,7 @@ func _test_chaos_timing() -> int:
 	return f
 
 
-## v5 scoring (GAME_PLAN.md §3-4): levels climb, the combo chain multiplies points and breaks, quests pay once.
+## v5 scoring: levels climb, the combo chain multiplies points and breaks, quests pay once.
 func _test_scoring() -> int:
 	var f := 0
 	if Rules.level(0.0) != 1 or Rules.level(Rules.LEVEL_S * 2 + 1) != 3 or Rules.level(999.0) != Rules.MAX_LEVEL:

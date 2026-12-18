@@ -1,6 +1,6 @@
 class_name Quests
 extends RefCounted
-## The shift's three QUESTS (GAME_PLAN.md §4): picked from the map's pool with the seed, counted from the Shift's
+## The shift's three QUESTS: picked from the map's pool with the seed, counted from the Shift's
 ## cues on the host, sent to the guest in the globals. Each one done pays Rules.QUEST_COINS and, after a moment,
 ## makes way for a new random quest that asks a little more: they never run out.
 

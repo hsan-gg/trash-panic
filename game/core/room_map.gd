@@ -130,7 +130,7 @@ func solid_rects(solo: bool) -> Array[Rect2i]:
 	return out
 
 
-## Problems that make the room unplayable; empty when it's fine (PLAN.md).
+## Problems that make the room unplayable; empty when it's fine.
 func problems() -> Array:
 	var out := []
 	if not spawns.has(1) or not spawns.has(2):
