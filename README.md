@@ -38,7 +38,7 @@ A broken machine called **the Dropper** rains waste onto a recycling floor split
 | Rot & Roll | compost | food rots, the floor tilts |
 | Circuit Breakers | e-waste | machine inputs trip, robots go rogue |
 
-Full details: [`TRASH_PANIC_gameplay.pdf`](TRASH_PANIC_gameplay.pdf) · technical dossier: [`TRASH_PANIC_technical.pdf`](TRASH_PANIC_technical.pdf) · pitch: [`TRASH_PANIC_pitch_script.pdf`](TRASH_PANIC_pitch_script.pdf), [`presentation/`](presentation/) (open `index.html`).
+Full details: [`TRASH_PANIC_gameplay.pdf`](docs/TRASH_PANIC_gameplay.pdf) · technical dossier: [`TRASH_PANIC_technical.pdf`](docs/TRASH_PANIC_technical.pdf) · pitch: [`TRASH_PANIC_pitch_script.pdf`](docs/TRASH_PANIC_pitch_script.pdf), [`presentation/`](presentation/) (open `index.html`).
 
 ## Project layout
 
